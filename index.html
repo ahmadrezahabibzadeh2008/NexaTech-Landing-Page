@@ -1,0 +1,867 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <!-- ================= Meta ================= -->
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="NexaTech is a modern responsive landing page built with HTML, CSS and JavaScript featuring Dark Mode, Responsive Design and Smooth Animations.">
+
+    <!-- ================= Title ================= -->
+
+    <title>NexaTech | Modern Technology Landing Page</title>
+
+    <!-- ================= Google Fonts ================= -->
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- ================= CSS ================= -->
+
+    <link rel="stylesheet" href="Landing-Page.css">
+
+    <link rel="icon" type="image/png" href="img/icon.png">
+
+</head>
+
+<body>
+
+    <!-- ==================================================
+         HEADER
+    =================================================== -->
+
+    <header class="header">
+
+        <div class="container">
+
+            <nav class="navbar">
+
+                <!-- Logo -->
+
+                <div class="logo">
+                    NexaTech
+                </div>
+
+                <!-- Navigation -->
+
+                <ul class="nav-links">
+
+                    <li><a href="#home">Home</a></li>
+
+                    <li><a href="#features">Features</a></li>
+
+                    <li><a href="#pricing">Pricing</a></li>
+
+                    <li><a href="#about">About</a></li>
+
+                    <li><a href="#contact">Contact</a></li>
+
+                </ul>
+
+                <!-- Buttons -->
+
+                <div class="nav-buttons">
+
+                    <a href="#" class="btn-login">
+                        Sign In
+                    </a>
+
+                    <a href="#" class="btn-primary">
+                        Get Started
+                    </a>
+
+                    <button
+                        id="theme-toggle"
+                        class="theme-toggle"
+                        aria-label="Toggle Dark Mode">
+
+                        🌙
+
+                    </button>
+
+                </div>
+                
+                <button class="menu-toggle" id="menu-toggle">
+                        ☰
+                    </button>
+
+            </nav>
+
+        </div>
+
+    </header>
+        <!-- ==================================================
+         HERO SECTION
+    =================================================== -->
+
+    <section class="hero" id="home">
+
+        <!-- Background Blur -->
+
+        <div class="blur blur-1"></div>
+        <div class="blur blur-2"></div>
+
+        <div class="container hero-content">
+
+            <!-- Hero Text -->
+
+            <div class="hero-text">
+
+                <span class="hero-tag">
+                    🚀 Future of Technology
+                </span>
+
+                <h1 class="hero-title">
+                    Build Smarter Digital Products With AI
+                </h1>
+
+                <p class="hero-description">
+                    We create beautiful, fast and scalable web experiences that help your business grow.
+                </p>
+
+                <div class="hero-buttons">
+
+                    <a href="#" class="btn-primary">
+                        Get Started
+                    </a>
+
+                    <a href="#" class="btn-secondary">
+                        Learn More
+                    </a>
+
+                </div>
+
+            </div>
+
+            <!-- Hero Image -->
+
+            <div class="hero-image">
+
+                <img
+                    src="img/hero.png"
+                    alt="Hero Image">
+
+                <!-- Floating Card 1 -->
+
+                <div class="floating-card card-1">
+
+                    <span>📈</span>
+
+                    <div>
+
+                        <h4>Analytics</h4>
+
+                        <p>+24.8% Growth</p>
+
+                    </div>
+
+                </div>
+
+                <!-- Floating Card 2 -->
+
+                <div class="floating-card card-2">
+
+                    <span>⚡</span>
+
+                    <div>
+
+                        <h4>Performance</h4>
+
+                        <p>99.9% Uptime</p>
+
+                    </div>
+
+                </div>
+
+                <!-- Floating Card 3 -->
+
+                <div class="floating-card card-3">
+
+                    <span>🤖</span>
+
+                    <div>
+
+                        <h4>AI Assistant</h4>
+
+                        <p>Always Online</p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+        <!-- ==================================================
+         TRUSTED COMPANIES
+    =================================================== -->
+
+    <section class="trusted">
+
+        <p class="trusted-text">
+            Trusted by innovative companies worldwide
+        </p>
+
+        <div class="logo-slider">
+
+            <div class="logo-track">
+
+                <img src="img/google.svg" alt="Google">
+                <img src="img/microsoft.svg" alt="Microsoft">
+                <img src="img/spotify.svg" alt="Spotify">
+                <img src="img/slack.svg" alt="Slack">
+                <img src="img/netflix.svg" alt="Netflix">
+                <img src="img/airbnb.svg" alt="Airbnb">
+
+                <!-- Duplicate Logos For Infinite Animation -->
+
+                <img src="img/google.svg" alt="Google">
+                <img src="img/microsoft.svg" alt="Microsoft">
+                <img src="img/spotify.svg" alt="Spotify">
+                <img src="img/slack.svg" alt="Slack">
+                <img src="img/netflix.svg" alt="Netflix">
+                <img src="img/airbnb.svg" alt="Airbnb">
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ==================================================
+         FEATURES
+    =================================================== -->
+
+    <section class="features" id="features">
+
+        <div class="container">
+
+            <div class="section-title">
+
+                <span>Features</span>
+
+                <h2>Why Choose NexaTech?</h2>
+
+                <p>
+                    Discover powerful features designed to help your business
+                    grow faster and smarter.
+                </p>
+
+            </div>
+
+            <div class="features-grid">
+
+                <!-- Feature 1 -->
+
+                <div class="feature-card">
+
+                    <div class="feature-icon">⚡</div>
+
+                    <h3>Fast Performance</h3>
+
+                    <p>
+                        Lightning-fast websites optimized for speed and user
+                        experience.
+                    </p>
+
+                </div>
+
+                <!-- Feature 2 -->
+
+                <div class="feature-card">
+
+                    <div class="feature-icon">🔒</div>
+
+                    <h3>Secure Platform</h3>
+
+                    <p>
+                        Advanced security solutions to protect your business
+                        and customers.
+                    </p>
+
+                </div>
+
+                <!-- Feature 3 -->
+
+                <div class="feature-card">
+
+                    <div class="feature-icon">🤖</div>
+
+                    <h3>AI Powered</h3>
+
+                    <p>
+                        Smart automation powered by modern artificial
+                        intelligence.
+                    </p>
+
+                </div>
+
+                <!-- Feature 4 -->
+
+                <div class="feature-card">
+
+                    <div class="feature-icon">☁️</div>
+
+                    <h3>Cloud Hosting</h3>
+
+                    <p>
+                        Reliable cloud infrastructure with high availability
+                        and seamless scalability for your business.
+                    </p>
+
+                </div>
+
+                <!-- Feature 5 -->
+
+                <div class="feature-card">
+
+                    <div class="feature-icon">📊</div>
+
+                    <h3>Analytics</h3>
+
+                    <p>
+                        Track your business performance with real-time insights
+                        and detailed analytics.
+                    </p>
+
+                </div>
+
+                <!-- Feature 6 -->
+
+                <div class="feature-card">
+
+                    <div class="feature-icon">🎨</div>
+
+                    <h3>Modern Design</h3>
+
+                    <p>
+                        Beautiful and responsive interfaces designed to deliver
+                        an outstanding user experience.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+        <!-- ==================================================
+         STATISTICS
+    =================================================== -->
+
+    <section class="stats">
+
+        <div class="container">
+
+            <div class="stats-grid">
+
+                <div class="stat-card">
+                    <h2 data-target="500">0</h2>
+                    <p>Projects Completed</p>
+                </div>
+
+                <div class="stat-card">
+                    <h2 data-target="120">0</h2>
+                    <p>Happy Clients</p>
+                </div>
+                
+                <div class="stat-card">
+                    <h2 data-target="99">0</h2>
+                    <p>Server Uptime</p>
+                </div>
+                
+                <div class="stat-card">
+                    <h2 data-target="24">0</h2>
+                    <p>Customer Support</p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ==================================================
+         ABOUT
+    =================================================== -->
+
+    <section class="about" id="about">
+
+        <div class="container about-content">
+
+            <!-- About Image -->
+
+            <div class="about-image">
+
+                <img
+                    src="img/about.png"
+                    alt="About Image">
+
+            </div>
+
+            <!-- About Text -->
+
+            <div class="about-text">
+
+                <span class="section-subtitle">
+                    About Us
+                </span>
+
+                <h2>
+                    We Build The Future Of Digital Innovation
+                </h2>
+
+                <p>
+                    NexaTech helps businesses create modern, scalable and
+                    intelligent digital products with cutting-edge technology
+                    and AI-powered solutions.
+                </p>
+
+                <ul class="about-list">
+
+                    <li>✔ AI Powered Solutions</li>
+                    <li>✔ Enterprise Security</li>
+                    <li>✔ Cloud Infrastructure</li>
+                    <li>✔ 24/7 Technical Support</li>
+
+                </ul>
+
+                <a href="#" class="btn-primary">
+                    Learn More
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ==================================================
+         SERVICES
+    =================================================== -->
+
+    <section class="services">
+
+        <div class="container">
+
+            <div class="section-title">
+
+                <span>Our Services</span>
+
+                <h2>What We Can Do For You</h2>
+
+                <p>
+                    We deliver innovative digital solutions designed to help
+                    businesses grow faster and smarter.
+                </p>
+
+            </div>
+
+            <div class="services-grid">
+
+                <!-- Service 1 -->
+
+                <div class="service-card">
+
+                    <div class="service-icon">🤖</div>
+
+                    <h3>AI Development</h3>
+
+                    <p>
+                        Smart AI-powered solutions for modern businesses.
+                    </p>
+
+                </div>
+
+                <!-- Service 2 -->
+
+                <div class="service-card">
+
+                    <div class="service-icon">🌐</div>
+
+                    <h3>Web Development</h3>
+
+                    <p>
+                        Modern, responsive and high-performance websites.
+                    </p>
+
+                </div>
+
+                <!-- Service 3 -->
+
+                <div class="service-card">
+
+                    <div class="service-icon">📱</div>
+
+                    <h3>Mobile Apps</h3>
+
+                    <p>
+                        Beautiful Android and iOS applications.
+                    </p>
+
+                </div>
+
+                <!-- Service 4 -->
+
+                <div class="service-card">
+
+                    <div class="service-icon">☁️</div>
+
+                    <h3>Cloud Solutions</h3>
+
+                    <p>
+                        Secure cloud infrastructure and hosting services.
+                    </p>
+
+                </div>
+
+                <!-- Service 5 -->
+
+                <div class="service-card">
+
+                    <div class="service-icon">🔐</div>
+
+                    <h3>Cyber Security</h3>
+
+                    <p>
+                        Protect your business with advanced security.
+                    </p>
+
+                </div>
+
+                <!-- Service 6 -->
+
+                <div class="service-card">
+
+                    <div class="service-icon">📈</div>
+
+                    <h3>Digital Marketing</h3>
+
+                    <p>
+                        Increase your brand visibility and online growth.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+        <!-- ==================================================
+         PRICING
+    =================================================== -->
+
+    <section class="pricing" id="pricing">
+
+        <div class="container">
+
+            <div class="section-title">
+
+                <span>Pricing</span>
+
+                <h2>Choose Your Perfect Plan</h2>
+
+                <p>
+                    Flexible pricing plans designed for startups,
+                    growing businesses and enterprises.
+                </p>
+
+            </div>
+
+            <div class="pricing-grid">
+
+                <!-- ================= Basic Plan ================= -->
+
+                <div class="price-card">
+
+                    <h3>Basic</h3>
+
+                    <h1>$19</h1>
+
+                    <p class="price-month">/month</p>
+
+                    <ul>
+
+                        <li>✔ 5 Projects</li>
+                        <li>✔ Email Support</li>
+                        <li>✔ Analytics</li>
+                        <li>✔ Basic Security</li>
+
+                    </ul>
+
+                    <a href="#" class="btn-secondary">
+                        Get Started
+                    </a>
+
+                </div>
+
+                <!-- ================= Pro Plan ================= -->
+
+                <div class="price-card active-plan">
+
+                    <span class="popular">
+                        Most Popular
+                    </span>
+
+                    <h3>Pro</h3>
+
+                    <h1>$49</h1>
+
+                    <p class="price-month">/month</p>
+
+                    <ul>
+
+                        <li>✔ Unlimited Projects</li>
+                        <li>✔ Priority Support</li>
+                        <li>✔ AI Tools</li>
+                        <li>✔ Cloud Backup</li>
+
+                    </ul>
+
+                    <a href="#" class="btn-primary">
+                        Get Started
+                    </a>
+
+                </div>
+
+                <!-- ================= Enterprise Plan ================= -->
+
+                <div class="price-card">
+
+                    <h3>Enterprise</h3>
+
+                    <h1>$99</h1>
+
+                    <p class="price-month">/month</p>
+
+                    <ul>
+
+                        <li>✔ Unlimited Everything</li>
+                        <li>✔ Dedicated Team</li>
+                        <li>✔ Premium Security</li>
+                        <li>✔ 24/7 Support</li>
+
+                    </ul>
+
+                    <a href="#" class="btn-secondary">
+                        Contact Us
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ==================================================
+         TESTIMONIALS
+    =================================================== -->
+
+    <section class="testimonials">
+
+        <div class="container">
+
+            <div class="section-title">
+
+                <span>Testimonials</span>
+
+                <h2>What Our Clients Say</h2>
+
+                <p>
+                    Trusted by companies around the world.
+                </p>
+
+            </div>
+
+            <div class="testimonial-grid">
+
+                <!-- Testimonial 1 -->
+
+                <div class="testimonial-card">
+
+                    <img
+                        src="img/avatar1.jpg"
+                        alt="John Smith">
+
+                    <h3>John Smith</h3>
+
+                    <span>CEO</span>
+
+                    <p>
+                        NexaTech transformed our business with
+                        modern AI solutions.
+                    </p>
+
+                </div>
+
+                <!-- Testimonial 2 -->
+
+                <div class="testimonial-card">
+
+                    <img
+                        src="img/avatar2.jpg"
+                        alt="Emma Wilson">
+
+                    <h3>Emma Wilson</h3>
+
+                    <span>Designer</span>
+
+                    <p>
+                        Amazing experience. Beautiful design and
+                        excellent support.
+                    </p>
+
+                </div>
+
+                <!-- Testimonial 3 -->
+
+                <div class="testimonial-card">
+
+                    <img
+                        src="img/avatar3.jpg"
+                        alt="Michael Brown">
+
+                    <h3>Michael Brown</h3>
+
+                    <span>Developer</span>
+
+                    <p>
+                        Highly recommended for startups and
+                        enterprises.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+        <!-- ==================================================
+         FAQ
+    =================================================== -->
+
+    <section class="faq" id="faq">
+
+        <div class="container">
+
+            <div class="section-title">
+
+                <span>FAQ</span>
+
+                <h2>Frequently Asked Questions</h2>
+
+            </div>
+
+            <!-- Question 1 -->
+
+            <div class="faq-item">
+
+                <h3>How do I get started?</h3>
+
+                <p>
+                    Choose a pricing plan and contact us.
+                </p>
+
+            </div>
+
+            <!-- Question 2 -->
+
+            <div class="faq-item">
+
+                <h3>Can I upgrade later?</h3>
+
+                <p>
+                    Yes, anytime.
+                </p>
+
+            </div>
+
+            <!-- Question 3 -->
+
+            <div class="faq-item">
+
+                <h3>Is support included?</h3>
+
+                <p>
+                    Absolutely! We provide 24/7 customer support.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ==================================================
+         CALL TO ACTION
+    =================================================== -->
+
+    <section class="cta" id="Contact">
+
+        <div class="container">
+
+            <h2>
+                Ready To Build Something Amazing?
+            </h2>
+
+            <p>
+                Let's create your next digital product.
+            </p>
+
+            <a href="#" class="btn-primary">
+                Get Started
+            </a>
+
+        </div>
+
+    </section>
+
+    <!-- ==================================================
+         FOOTER
+    =================================================== -->
+
+    <footer class="footer">
+
+        <div class="container">
+
+            <h2>NexaTech</h2>
+
+            <p>
+                © 2026 NexaTech. All Rights Reserved.
+            </p>
+
+        </div>
+
+    </footer>
+
+    <!-- ==================================================
+         BACK TO TOP
+    =================================================== -->
+
+    <button id="backToTop" class="back-to-top">
+        ↑
+    </button>
+
+    <!-- ==================================================
+         JAVASCRIPT
+    =================================================== -->
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
